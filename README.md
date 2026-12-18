@@ -3,7 +3,7 @@
 A responsive personal portfolio presenting my education, selected projects, current technical foundations, and entry-level career interests.
 
 ## Live preview
-The current published GitHub Pages site is served from the `main` branch. This redesign is being prepared on `feat/recruiter-ready-portfolio` and is **not published yet**.
+This redesign is being prepared on `feat/recruiter-ready-portfolio` and is **not published yet**. Configure GitHub Pages after reviewing and approving the changes.
 
 ## About
 I am pursuing a B.Tech in Computer Science and Engineering at Sri Venkateshwara College of Engineering and Technology, with expected graduation in 2027. I am building practical foundations in web technologies, software testing, and AWS cloud fundamentals.
